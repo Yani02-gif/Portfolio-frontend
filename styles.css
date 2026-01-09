@@ -29,28 +29,26 @@ body {
     animation: fadeIn 1s ease;
 }
 
-.hero h1 {
-    font-family: 'Montserrat', sans-serif;
+.hero__title {
     font-size: clamp(2.5rem, 5vw, 3.5rem);
     font-weight: 700;
     margin-bottom: 0.5rem;
 }
 
-.hero p {
+.hero__subtitle {
     font-size: 1.6rem;
     color: #001a;
     margin-bottom: 2rem;
 }
 
-
-.contacts {
+.hero__contacts {
     display: flex;
     flex-wrap: wrap;
     gap: 2rem;
     justify-content: center;
 }
 
-.contacts a {
+.hero__link {
     text-decoration: none;
     padding: 0.7rem 1.5rem;
     border-radius: 999px;
@@ -60,9 +58,9 @@ body {
     transition: all 0.3s ease;
 }
 
-.contacts a:hover {
+.hero__link:hover {
     background-color: #66f;
-    color: #ffffff;
+    color: #fff;
     transform: translateY(-3px);
     box-shadow: 0 8px 20px rgba(99, 102, 241, 0.25);
 }
