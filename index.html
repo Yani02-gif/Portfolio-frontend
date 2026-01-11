@@ -21,71 +21,75 @@
     </div>
 </header>
 <section class="me">
-    <h2>Un poco de mi</h2>
-    <p>
+    <h2 class="me__title">Un poco de mi</h2>
+    <p class="me_text">
         Soy estudiante de Tecnologías de la Información, actualmente enfocada en Frontend.
         Me interesa seguir aprendiendo, trabajar en equipo y crear interfaces simples, funcionales y responsive.
     </p>
 </section>
+
 <section class="skills">
-    <h2>Mis habilidades en Frontend/Maquetación</h2>
-    <ul class="skills-list">
-        <li>HTML5 Semántico</li>
-        <li>CSS3</li>
-        <li>JavaScript</li>
-        <li>Responsive Design</li>
-        <li>Git & GitHub</li>
-        <li>Figma (básico)</li>
-        <li>Maquetación de componentes</li>
-        <li>Flexbox (layout y alineación)</li>
-    </ul>
-</section>    
-<section  class="skills">
-    <h2>Habilidades en Lógica y Programación</h2>
-    <ul class="skills-list">
-        <li>Node.js (CommonJS)</li>
-        <li>Herencia y Polimorfismo</li>
-        <li>Tests unitarios con Jest</li>
-        <li>Programación Orientada a Objetos</li>
+    <h2 class="skills__title">Mis habilidades en Frontend/Maquetación</h2>
+
+    <ul class="skills__list">
+        <li class="skills__item">HTML5 Semántico</li>
+        <li class="skills__item">CSS3</li>
+        <li class="skills__item">JavaScript</li>
+        <li class="skills__item">Responsive Design</li>
+        <li class="skills__item">Git & GitHub</li>
+        <li class="skills__item">Figma (básico)</li>
+        <li class="skills__item">Maquetación de componentes</li>
+        <li class="skills__item">Flexbox (layout y alineación)</li>
     </ul>
 </section>
+
+<section  class="skills">
+    <h2>Habilidades en Lógica y Programación</h2>
+    <ul class="skills__list">
+        <li class="skills__item">Node.js (CommonJS)</li>
+        <li class="skills__item">Herencia y Polimorfismo</li>
+        <li class="skills__item">Tests unitarios con Jest</li>
+        <li class="skills__item">Programación Orientada a Objetos</li>
+    </ul>
+</section>
+
 <section class="exp">
-    <h2>Busco mi Primera experiencia IT</h2>
-    <ul>
-        <li>Pasantías</li>
-        <li>Prácticas</li>
-        <li>Frontend JR</li>
+    <h2 class="exp__title">Busco mi Primera experiencia IT</h2>
+    <ul class="exp__list">
+        <li class="exp__item">Pasantías</li>
+        <li class="exp__item">Prácticas</li>
+        <li class="exp__item">Frontend JR</li>
     </ul>
 
-    <p>Dispongo de muchas ganas de aprender e iniciativa.</p>
+    <p class="exp_text">Dispongo de muchas ganas de aprender e iniciativa.</p>
 </section>
 
 <section class="projects">
-    <h2>Proyectos</h2>
+    <h2 class="projects__title">Proyectos</h2>
     <div class="project-card">
-        <img src="imagenes/construcciones.png" alt="Landing Page de Construcciones Paez"> 
-        <h3>Landing Page | Construcciones Paez</h3>
-        <p>
+        <img class="project-card__image" src="imagenes/construcciones.png" alt="Landing Page de Construcciones Paez"> 
+        <h3 class="project-card__title">Landing Page | Construcciones Paez</h3>
+        <p class="project-card__description">
             Landing page profesional para servicios de construcción, orientada a mostrar
             servicios y generar contacto directo por WhatsApp.
         </p>
 
-        <div class="project-link">
-            <a href="https://yani02-gif.github.io/Landing-Page-Construcciones-Paez/" target="_blank" rel="noopener noreferrer">Ver Demo</a>
-            <a href="https://github.com/Yani02-gif/Landing-Page-Construcciones-Paez" target="_blank" rel="noopener noreferrer">Ver Codigo</a>
+        <div class="project-card__links">
+            <a class="project-card__link" href="https://yani02-gif.github.io/Landing-Page-Construcciones-Paez/" target="_blank" rel="noopener noreferrer">Ver Demo</a>
+            <a class="project-card__link" href="https://github.com/Yani02-gif/Landing-Page-Construcciones-Paez" target="_blank" rel="noopener noreferrer">Ver Codigo</a>
         </div>
     </div>
 </section>
 
-<section class="talk">
-    <h2>Hablemos</h2>
-    <p>¿Te interesa mi perfil y querés contactarme?</p>
-    <a href="#cto" class="talking">Ir a contactos</a>
+<section class="contact">
+    <h2 class="contact__title">Hablemos</h2>
+    <p class="contact__text">¿Te interesa mi perfil y querés contactarme?</p>
+    <a href="#cto" class="contact__button">Ir a contactos</a>
 </section>
 
 
-<footer>
-    <p> Yani Páez · Frontend Junior</p>
+<footer  class="footer">
+    <p class="footer__text"> Yani Páez · Frontend Junior</p>
 </footer>
 <script src="script.js"></script>
 </body>
